@@ -15,6 +15,7 @@ docker run --name NOME_CONTAINER -p 8000:80 -e "ASPNETCORE_ENVIRONMENT=Developme
 GERANDO CERTIFICADO:
 
 `dotnet dev-certs https -ep $env:USERPROFILE.aspnet\https\aspnetapp.pfx -p SUA_SENHA`
+
 `dotnet dev-certs https --trust`
 
 INICIANDO CONTAINER:
